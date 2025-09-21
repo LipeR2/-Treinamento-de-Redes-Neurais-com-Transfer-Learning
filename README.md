@@ -20,7 +20,4 @@ O projeto consiste em aplicar o método de Transfer Learning em uma rede de Deep
 
 3. Já o dataset para download pode ser acessado por meio deste outro link: https://www.microsoft.com/en-us/download/details.aspx?id=54765.
 
-Observações: Neste projeto, você pode usar sua própria base de dados (exemplo: fotos suas, dos seus pais, dos seus amigos, dos seus animais domésticos, etc), o exemplo de gatos e cachorros, pode ser substituído por duas outras classes do seu interesse. O Dataset criado em nosso projeto anterior, pode ser utilizado agora.
-
-### GitHub
-Todo código-fonte desenvolvido durante o curso foi versionado no GitHub, no seguinte endereço: github.com/diegobrunoDIO/diegobrunoDIO/projects
+Observações: Neste projeto, você pode usar sua própria base de dados (exemplo: fotos suas, dos seus pais, dos seus amigos, dos seus animais domésticos, etc), o exemplo de gatos e cachorros, pode ser substituído por duas outras classes do seu interesse.
